@@ -1,8 +1,11 @@
-## Changelog
-
-Updates will come out ever day
-
-***
-1. Added a new help cmd
-2. Added Webhooks (thanks nirlep<3)
-3. Removed unused cmds
+# Change Log
+All notable changes to this project will be documented in this file.
+ 
+The format is based on [Keep a Changelog](http://keepachangelog.com/)
+and this project adheres to [Semantic Versioning](http://semver.org/).
+ 
+## [Released] - 2021-08-03
+ 
+### Added
+- Help Command  Now you can do ?help
+ 
