@@ -1,0 +1,1 @@
+Note: Moving to pycord soon
