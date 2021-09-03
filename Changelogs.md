@@ -7,5 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ## [Released] - 2021-08-03
  
 ### Added
-- Help Command  Now you can do ?help
+- Help Command\
+Now you can do ?help
  
+- Webhooks\
+All messages to tickets will now be webhooks
