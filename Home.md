@@ -1,6 +1,7 @@
 # Fish-Mail Wiki!
 The mod mail bot for Fish Hosting\
-Note: You are not allowed to remove the names in the credit command
+Note: You are not allowed to remove the names in the credit command\
+Note: If you want any ideas/commands added to the bot please tell me [here](https://github.com/DeveloperJosh/Fish-Mail/discussions/2)
 
 ## Installing Modules
 Run in command prompt
@@ -35,6 +36,19 @@ STAFF_EMOJI='emoji'
 PREFIXES=['<', '?']
 STATUS='My Dms'
 ```
+
+## How to run
+
+```py
+# Linux/MacOS
+python3 main.py
+
+# Windows
+py main.py
+```
+## Running 
+Tis is what you should see when the bot is running
+![](https://cdn.discordapp.com/attachments/877208401111838790/884126144335589396/unknown.png)
 
 ## Commands
 ```
